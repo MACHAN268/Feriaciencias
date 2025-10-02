@@ -1,0 +1,95 @@
+
+
+.g{
+    color: whitesmoke;
+    text-align: center;
+    display: flex;
+    font-size: 30px;
+    padding: 20px; 
+    background: orange;
+    text-shadow:gray;
+    border-radius: 20px;
+}
+
+
+
+.ia{ 
+ width: 100%;
+ height: auto;
+ text-decoration: center;
+ text-align: center;
+}
+.ia img{
+    border-radius: 20px;
+
+}
+
+.f{ 
+ width: 100%;
+ height: auto;
+ text-decoration: center;
+ text-align: center;
+}
+.f img{
+    border-radius: 20px;
+
+}
+
+.e{ 
+ width: 100%;
+ height: auto;
+ text-decoration: center;
+ text-align: center;
+}
+.e img{
+    border-radius: 20px;
+
+}
+.r{ 
+ width: 100%;
+ height: auto;
+ text-decoration: center;
+ text-align: center;
+}
+.r img{
+    border-radius: 20px;
+
+}
+.m{ 
+ width: 100%;
+ height: auto;
+ text-decoration: center;
+ text-align: center;
+}
+.m img{
+    border-radius: 20px;
+
+}
+
+.l{ 
+ width: 100%;
+ height: auto;
+ text-decoration: center;
+ text-align: center;
+}
+.l img{
+    border-radius: 20px;
+
+}
+
+.p{ 
+ width: 100%;
+ height: auto;
+ text-decoration: center;
+ text-align: center;
+}
+.p img{
+    border-radius: 20px;
+
+}
+
+a{
+   color:brown;
+   width: auto;
+   width: 100%;
+}

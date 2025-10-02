@@ -1,0 +1,128 @@
+.o{
+color: white;
+background: #2c3e50;
+text-align: center;
+display:flex ;
+font-size: 20px;
+
+}
+h1{
+    
+    text-align: center;
+    font-size: 50px;
+    background: blue;
+    margin: 2px;
+    border-radius: 10px;
+    color: white;
+
+}
+
+.liceo{
+    text-align: center;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    font-size: 50px;
+    padding: 50px;
+    color: white;
+}
+
+
+
+.logo{
+    position: absolute;
+    top: 25px;
+    left: 25px;
+   width: 350px;
+   transition: transform 0.6s ease;
+
+}
+.logo:hover{
+    transform: rotate(360deg) scale(0.6);
+}
+
+nav{
+    display: flex;
+    background:blue;
+    text-align: center;
+    align-items: center;
+    flex-direction: column;
+   font-size: 50px;
+}
+
+.q{
+    color: whitesmoke;
+    text-align: center;
+    display: flex;
+    font-size: 25px;
+    padding: 20px; 
+    background: orange;
+    text-shadow:gray;
+    border-radius: 20px;
+}
+
+.q img{
+     border-radius: 20px;
+}
+
+.l{
+    color: whitesmoke;
+    text-align: center;
+    display: flex;
+    font-size: 25px;
+    padding: 20px; 
+    background: orange;
+    text-shadow:gray;
+    border-radius: 20px;
+}
+
+
+.feria{ 
+ width: 100%;
+ height: auto;
+ text-decoration: center;
+ text-align: center;
+  transition: transform 0.6s ease;
+}
+.feria img{
+    border-radius: 20px;
+}
+.feria img:hover{
+    border-radius: 20px;
+    transform: rotate(360deg) scale(1.2);
+}
+
+.ins{
+ width: 100%;
+ height: auto;
+ text-decoration: center;
+ text-align: center;
+  transition: transform 0.6s ease;
+ 
+}
+.ins img{
+    width: 500px;
+    border-radius: 20px;
+}
+.ins img:hover{
+ border-radius: 20px;
+transform: rotate(360deg) scale(1.2);
+}
+
+footer{
+background: #2c3e50;
+color: white;
+text-align: center;
+padding: 15px;
+margin-top: 20px;
+font-size: 20px;
+
+ }
+
+a{
+   color:white;
+    width: auto;
+  
+}
+
+

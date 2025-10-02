@@ -1,0 +1,57 @@
+
+
+.n{ 
+   text-align: center;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    color:chocolate;
+    font-size: 50px;
+    background: rgb(221, 219, 214);
+    color:orange;
+    padding: 20px;
+
+}
+.n{
+    border-radius: 20px;
+}
+header :hover{
+    transform: scale(1.05 );
+    transition: 0.7s ease;
+}
+
+.a{
+     color: whitesmoke;
+    text-align: center;
+    display: flex;
+    font-size: 35px;
+    padding: 20px;
+    text-shadow:gray;
+    border-radius: 20px;
+    background-color: orange;
+}
+
+.a:hover{
+    transform: scale(1.05 );
+    transition: 0.7s ease;
+}
+
+
+.k{
+
+ text-decoration: center;
+ text-align: center;
+ 
+}
+.k img{
+ border-radius: 20px;
+ width: 390px;
+ height: auto;
+}
+
+a{
+   color:brown;
+   width: auto;
+}
+
+
